@@ -4,15 +4,15 @@ import { QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/not-found";
-import Home from "@/pages/home";
-import Disclaimers from "@/pages/disclaimers";
-import ApplicantInfo from "@/pages/applicant-info";
-import PersonalInfo from "@/pages/personal-info";
-import TravelInfo from "@/pages/travel-info";
-import Eligibility from "@/pages/eligibility";
-import Review from "@/pages/review";
-import Payment from "@/pages/payment";
-import Status from "@/pages/status";
+import Home from "@/pages/home.tsx";
+import Disclaimers from "@/pages/disclaimers.tsx";
+import ApplicantInfo from "@/pages/applicant-info.tsx";
+import PersonalInfo from "@/pages/personal-info.tsx";
+import TravelInfo from "@/pages/travel-info.tsx";
+import Eligibility from "@/pages/eligibility.tsx";
+import Review from "@/pages/review.tsx";
+import Payment from "@/pages/payment.tsx";
+import Status from "@/pages/status.tsx";
 
 function Router() {
   return (

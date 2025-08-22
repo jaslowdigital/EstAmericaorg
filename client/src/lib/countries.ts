@@ -274,67 +274,25 @@ export const US_STATES = [
   { code: "NV", name: "Nevada" },
   { code: "NH", name: "New Hampshire" },
   { code: "NJ", name: "New Jersey" },
-  { code: "NM# thoughts
-
-Looking at the requirements, I need to create a comprehensive USA Travel Visa application website for EstAmerica.org that replicates the official ESTA form structure. The design reference shows a professional, government-style interface with a patriotic red, white, and blue color scheme.
-
-Key requirements:
-1. Multi-step ESTA application form following official structure (7 steps)
-2. Patriotic red, white, blue color scheme
-3. Complete form validation matching official ESTA requirements
-4. Save and exit functionality with email retrieval
-5. Progress indicator
-6. Responsive design
-7. All form fields replicating official ESTA application
-
-From the design reference, I can see:
-- Header with EstAmerica.org branding and DHS seal
-- Step progress indicator with numbered circles
-- Multi-section form with passport information, personal information, citizenship questions, and contact information
-- Sample passport reference section
-- Navigation buttons for previous/next steps
-- Professional footer with official information
-
-I'll need to create a React application with multiple pages for each step, form validation, state management, and a backend API for handling form submissions and email functionality.
-
-# useful_guidelines_from_blueprints
-
-From the javascript_mem_db blueprint:
-- Use in-memory storage (MemStorage) for temporary form data storage
-- Update IStorage interface for CRUD operations needed
-- Keep routes thin and use storage interface for operations
-- Validate request body using Zod schemas
-
-From the fullstack_js guidelines:
-- Put as much logic in frontend as possible
-- Generate data model first in shared/schema.ts
-- Use wouter for routing
-- Use shadcn forms with react-hook-form and zodResolver
-- Use @tanstack/react-query for data fetching
-- Add data-testid attributes to interactive elements
-
-# directory_structure
-
-```json
-[
-  {"path": "shared/schema.ts", "status": "overwritten"},
-  {"path": "server/storage.ts", "status": "overwritten"},
-  {"path": "server/routes.ts", "status": "overwritten"},
-  {"path": "client/src/App.tsx", "status": "overwritten"},
-  {"path": "client/src/index.css", "status": "overwritten"},
-  {"path": "tailwind.config.ts", "status": "overwritten"},
-  {"path": "client/src/components/ui/form.tsx", "status": "new"},
-  {"path": "client/src/components/Header.tsx", "status": "new"},
-  {"path": "client/src/components/Footer.tsx", "status": "new"},
-  {"path": "client/src/components/StepIndicator.tsx", "status": "new"},
-  {"path": "client/src/pages/DisclaimersPage.tsx", "status": "new"},
-  {"path": "client/src/pages/ApplicantInfoPage.tsx", "status": "new"},
-  {"path": "client/src/pages/PersonalInfoPage.tsx", "status": "new"},
-  {"path": "client/src/pages/TravelInfoPage.tsx", "status": "new"},
-  {"path": "client/src/pages/EligibilityPage.tsx", "status": "new"},
-  {"path": "client/src/pages/ReviewPage.tsx", "status": "new"},
-  {"path": "client/src/pages/PaymentPage.tsx", "status": "new"},
-  {"path": "client/src/pages/HomePage.tsx", "status": "new"},
-  {"path": "client/src/hooks/useFormData.ts", "status": "new"},
-  {"path": "client/src/lib/countries.ts", "status": "new"}
-]
+  { code: "NM", name: "New Mexico" },
+  { code: "NY", name: "New York" },
+  { code: "NC", name: "North Carolina" },
+  { code: "ND", name: "North Dakota" },
+  { code: "OH", name: "Ohio" },
+  { code: "OK", name: "Oklahoma" },
+  { code: "OR", name: "Oregon" },
+  { code: "PA", name: "Pennsylvania" },
+  { code: "RI", name: "Rhode Island" },
+  { code: "SC", name: "South Carolina" },
+  { code: "SD", name: "South Dakota" },
+  { code: "TN", name: "Tennessee" },
+  { code: "TX", name: "Texas" },
+  { code: "UT", name: "Utah" },
+  { code: "VT", name: "Vermont" },
+  { code: "VA", name: "Virginia" },
+  { code: "WA", name: "Washington" },
+  { code: "WV", name: "West Virginia" },
+  { code: "WI", name: "Wisconsin" },
+  { code: "WY", name: "Wyoming" },
+  { code: "DC", name: "District of Columbia" },
+];
